@@ -1,13 +1,15 @@
-public class Kubus extends Balok {
-    public Kubus(double sisi) {
-        // panggil konstruktor balok dengan tiga sisi sama
-        super(sisi, sisi, sisi);
+class Kubus extends BangunRuang {
+    double sisi;
+
+    Kubus(double s) {
+        sisi = s;
     }
 
-    @Override
-    public String nama() {
-        return "Kubus";
+    double volume() {
+        return sisi * sisi * sisi;
     }
 
-    // tidak perlu override volume/luasPermukaan karena sudah benar dari Balok
+    double luasPermukaan() {
+        return 6 * sisi * sisi;
+    }
 }
